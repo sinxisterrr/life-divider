@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 20" preserveAspectRatio="none">
+  <!-- Soft pastel gradient -->
+  <defs>
+    <linearGradient id="pastelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a0c4ff" />
+      <stop offset="50%" stop-color="#bdb2ff" />
+      <stop offset="100%" stop-color="#ffc6ff" />
+    </linearGradient>
+  </defs>
+  <!-- Divider line -->
+  <rect x="0" y="9" width="800" height="2" fill="url(#pastelGrad)" />
+</svg>
